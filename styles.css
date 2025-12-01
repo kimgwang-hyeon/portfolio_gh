@@ -28,10 +28,9 @@ body {
     width: var(--a4-width);
     min-height: var(--a4-height);
     padding: var(--page-padding);
-    margin: 0 auto 20px;
+    margin: 20px auto;
     background: white;
     box-shadow: 0 0 10px rgba(0,0,0,0.1);
-    page-break-after: always;
 }
 
 /* 인쇄 시 스타일 */
@@ -43,15 +42,10 @@ body {
 
     .page {
         width: var(--a4-width);
-        height: var(--a4-height);
+        min-height: var(--a4-height);
         margin: 0;
+        padding: var(--page-padding);
         box-shadow: none;
-        page-break-after: always;
-    }
-
-    @page {
-        size: A4;
-        margin: 0;
     }
 }
 
@@ -85,8 +79,8 @@ body {
 }
 
 .profile-photo {
-    max-width: 180px;
-    max-height: 240px;
+    max-width: 130px;
+    max-height: 175px;
     width: auto;
     height: auto;
     object-fit: contain;
@@ -131,10 +125,17 @@ body {
     border-bottom: 2px solid var(--border-color);
 }
 
+.contact-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 0;
+}
+
 .contact-item {
     display: flex;
     padding: 8px 0;
     font-size: 14px;
+    width: 50%;
 }
 
 .contact-item .label {
@@ -278,12 +279,27 @@ body {
     border-radius: 8px;
 }
 
+.project-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid var(--border-color);
+}
+
 .project-info {
     flex: 1;
 }
 
+.project-name-period {
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
 .project-title {
-    font-size: 28px;
+    font-size: 26px;
     font-weight: bold;
     margin-bottom: 8px;
     color: var(--secondary-color);
